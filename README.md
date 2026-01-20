@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🚀 Vibhor Singh | Portfolio
+# Vibhor Singh | Portfolio
 
 [![React](https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=white)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
